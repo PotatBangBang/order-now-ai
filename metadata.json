@@ -1,0 +1,9 @@
+
+{
+  "name": "OrderNow 2.0 - Restaurant OS",
+  "description": "A comprehensive QR-based restaurant management system featuring real-time order tracking, AI-powered smart ordering, vendor dashboards, and kitchen display systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
